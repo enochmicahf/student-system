@@ -1,0 +1,3 @@
+/uploads/documents/*
+!/uploads/documents/.gitkeep
+
